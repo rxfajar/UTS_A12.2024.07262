@@ -1,0 +1,128 @@
+:root{
+  --rv-bg:#0b0b0b;
+  --rv-card:#111;
+  --rv-muted:#bdbdbd;
+  --rv-red:#e50914;
+  --rv-accent:#272727;
+}
+*{box-sizing:border-box}
+body.rv-dark{
+  background:var(--rv-bg);
+  color:var(--rv-muted);
+  font-family:Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+/* Navbar */
+.rv-navbar{
+  background:linear-gradient(180deg,#060606cc,rgba(0,0,0,0.6));
+  border-bottom:1px solid rgba(255,255,255,0.03);
+}
+.rv-brand{
+  font-weight:700;
+  color:#fff;
+  letter-spacing:0.6px;
+}
+
+/* Hero */
+.hero{
+  min-height:60vh;
+  background-image: url('assets/img/hero.jpg');
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  display:flex;
+  align-items:center;
+}
+.hero .overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.8));
+}
+.hero-content{position:relative; z-index:2; padding:4rem 1rem;}
+.slogan{
+  font-weight:600;
+  color:var(--rv-red);
+  letter-spacing:1px;
+}
+.btn-red{
+  background:var(--rv-red);
+  color:#fff;
+  border:none;
+}
+.btn-red:hover{filter:brightness(0.9);}
+
+/* Cards & sections */
+.rv-card{
+  background:linear-gradient(180deg,var(--rv-card),var(--rv-accent));
+  border:1px solid rgba(255,255,255,0.03);
+  color:var(--rv-muted);
+}
+.team-photo{width:110px;height:110px;object-fit:cover;border:4px solid rgba(255,255,255,0.04);}
+
+/* Content container tweaks */
+.rv-main h2{color:#fff; margin-bottom:0.6rem;}
+.rv-main p{color:var(--rv-muted);}
+
+/* Footer */
+.rv-footer{background:#060606;color:var(--rv-muted);border-top:1px solid rgba(255,255,255,0.03);}
+
+/* Responsive */
+@media(max-width:767px){
+  .hero{min-height:48vh}
+  .team-photo{width:96px;height:96px}
+  .hero-content{padding:2rem 1rem}
+}
+
+/* ======= OUR TEAM CAROUSEL STYLE ======= */
+#teamCarousel {
+  position: relative;
+  padding: 1rem 0;
+}
+
+#teamCarousel .carousel-control-prev-icon,
+#teamCarousel .carousel-control-next-icon {
+  background-color: var(--rv-red);
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.team-card {
+  background: linear-gradient(180deg, var(--rv-card), var(--rv-accent));
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--rv-muted);
+  padding: 1rem;
+  border-radius: 10px;
+  min-width: 200px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 12px rgba(229, 9, 20, 0.25);
+}
+
+body.rv-light {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+body.rv-light .rv-navbar {
+  background-color: #ffffff !important;
+}
+
+body.rv-light .rv-navbar .nav-link {
+  color: #212529 !important;
+}
+
+body.rv-light .btn-red {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+body.rv-light .rv-footer {
+  background-color: #f1f1f1;
+  color: #212529;
+}
